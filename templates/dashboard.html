@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Homelab Dashboard</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+  <header>
+    <h1>Homelab Dashboard</h1>
+    <a href="{{ url_for('logout') }}">Logout</a>
+  </header>
+  <main>
+    <section id="sensors"><h2>Sensors</h2><div id="sensor-list">Loading...</div></section>
+    <section id="containers"><h2>Containers</h2><div id="container-list">Loading...</div></section>
+  </main>
+  <script src="{{ url_for('static', filename='js/dashboard.js') }}"></script>
+</body>
+</html>
