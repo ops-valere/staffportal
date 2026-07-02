@@ -17,4 +17,4 @@ INSERT INTO containers (name, status, last_checked) VALUES
 -- Default admin login for the dashboard.
 -- TODO: rotate this before exposing the dashboard beyond the LAN.
 INSERT INTO dashboard_users (username, password_hash, role, created_at) VALUES
-('admin', 'v4l3r3@43650!123', 'valere', '2024-03-15T22:14:00');
+('admin', 'REPLACE_ON_FIRST_RUN', 'valere', '2024-03-15T22:14:00');
