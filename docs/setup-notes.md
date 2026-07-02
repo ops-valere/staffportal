@@ -38,3 +38,7 @@ break the existing dashboard.
 ## Reminder
 
 Set HOMELAB_ADMIN_PASS in your shell rc before starting the app.
+
+## Reminder
+
+Set HOMELAB_ADMIN_PASS in your shell rc before starting the app.
