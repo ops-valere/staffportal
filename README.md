@@ -44,3 +44,7 @@ MIT. Do whatever you want with it.
 ## Screenshots
 
 Coming soon.
+
+## Screenshots
+
+Coming soon.
